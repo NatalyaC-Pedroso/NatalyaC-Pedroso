@@ -35,7 +35,7 @@
     
   </p>
 
-  ### 🌐 Contato
+  ### ☎️ Contato
 
   <p >
     <a href="mailto:natalyadecordovapedroso@gmail.com">
